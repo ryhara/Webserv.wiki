@@ -1,1 +1,1 @@
-42 Tokyo
+42Tokyo
