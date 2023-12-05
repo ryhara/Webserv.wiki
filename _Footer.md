@@ -1,1 +1,3 @@
-42Tokyo
+42Tokyoについて
+
+https://42tokyo.jp/
