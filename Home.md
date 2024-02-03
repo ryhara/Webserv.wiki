@@ -1,6 +1,6 @@
 Welcome to the webserv wiki!
 
-[README.md](https://github.com/ryhara/webserv/blob/main/README.md)
+[README.md](https://github.com/ryhara/Webserv/blob/main/README.md)
 
 [config](https://github.com/ryhara/webserv/wiki/config)
 
