@@ -19,6 +19,8 @@ print("Response Headers ", response.headers)
 print(response.text)
 ```
 
+- [7. 単純文 (simple statement) — Python 3.12.2 ドキュメント](https://docs.python.org/ja/3/reference/simple_stmts.html#the-yield-statement)
+
 ### クエリパラメータを指定したい時
 ```python
 https://www.google.com/?gl=us&hl=en&gws_rd=cr&pws=0
