@@ -51,6 +51,14 @@ files = {'file': img_data}
 response = requests.post(url, files=files)
 ```
 
+中身を転送したい時
+
+```
+with open('hoge.dummy', 'rb') as f:
+	file_data = f.read()
+response = requests.post(url, data=file_data)
+```
+
 ### headerを使用したい時
 
 ```python
