@@ -77,7 +77,7 @@ GETやPOSTのリクエストラインの後に、ヘッダー情報を追加出�
 
 使用例
 ```
-telnet -d localhost 4242
+$ telnet -d localhost 4242
 Trying ::1...
 telnet: connect to address ::1: Connection refused
 Trying 127.0.0.1...
