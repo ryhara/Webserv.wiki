@@ -5,6 +5,7 @@ Welcome to the webserv wiki!
 [config](https://github.com/ryhara/Webserv/wiki/config)
 
 [curl, telnet](https://github.com/ryhara/Webserv/wiki/curl)
+[python requests](https://github.com/ryhara/Webserv/wiki/python-requests)
 
 [レビュー用資料](https://github.com/ryhara/webserv/wiki/レビュー用資料)
 
