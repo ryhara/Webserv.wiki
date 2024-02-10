@@ -4,7 +4,7 @@ Welcome to the webserv wiki!
 
 [config](https://github.com/ryhara/Webserv/wiki/config)
 
-[curl, telnet](https://github.com/ryhara/Webserv/wiki/curl)
+[curl telnet](https://github.com/ryhara/Webserv/wiki/curl-telnet)
 
 [python requests](https://github.com/ryhara/Webserv/wiki/python-requests)
 
