@@ -53,6 +53,25 @@ response = requests.post(url, headers=headers, data=data)
 print(response.text)
 ```
 
+### chunkedのテスト例
+- yieldとは
+
+
+```
+import requests
+
+url = 'http://localhost:4242'
+headers = {'Transfer-Encoding': 'chunked'}
+
+def generate_data():
+    # ここでチャンクデータを生成します
+    yield 'hello'
+    yield 'world'
+
+response = requests.post(url, headers=headers, data=generate_data())
+print(response.text)
+```
+
 ## DELETE
 ```python
 url = 'http://localhost:4242/delete.html'
