@@ -1,4 +1,4 @@
-## curl
+# curl
 
 使用例
 ```shell
@@ -69,3 +69,23 @@ chunkedを試すのに使用
 
 - [Linux | curlコマンドの使い方(HTTPリクエスト) - わくわくBank](https://www.wakuwakubank.com/posts/800-linux-network-curl/)
 - [curl option 覚え書き #ShellScript - Qiita](https://qiita.com/takayukioda/items/edf371b3566bea64d046)
+
+# telnet
+-d はデバック用オプション、何が違うかは分からない
+GETやPOSTのリクエストラインの後に、ヘッダー情報を追加出来るらしいが、自分の環境だと１回Enter押しただけでリクエストが送信されてしまう。
+本来は2回のEnterで送信されるらしい。
+
+使用例
+```
+telnet -d localhost 4242
+Trying ::1...
+telnet: connect to address ::1: Connection refused
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+追加で入力する
+GET / HTTP/1.1
+```
+
+
+- [telnetでHTTP GETリクエストを送ってみる #Apache - Qiita](https://qiita.com/honeycom/items/d44590dd27d5dccb4b5a)
