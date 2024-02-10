@@ -55,8 +55,17 @@ print(response.text)
 
 ### chunkedのテスト例
 - yieldとは
+yieldを使うと1つずつdataを作成して、次に進むまで一度止めてくれるので、結果的にchunkedを再現できていると考えられる。
+
+> yield 式は [ジェネレータ](https://docs.python.org/ja/3/glossary.html#term-generator) 関数や [非同期ジェネレータ](https://docs.python.org/ja/3/glossary.html#term-asynchronous-generator) 関数を定義するときに使われます。従って、関数定義の本体でのみ使えます。 関数の本体で yield 式 を使用するとその関数はジェネレータ関数になり、 [async def](https://docs.python.org/ja/3/reference/compound_stmts.html#async-def) 関数の本体で使用するとそのコルーチン関数は非同期ジェネレータ関数になります。
+
 
 - [7. 単純文 (simple statement) — Python 3.12.2 ドキュメント](https://docs.python.org/ja/3/reference/simple_stmts.html#the-yield-statement)
+- [6. 式 (expression) — Python 3.12.2 ドキュメント](https://docs.python.org/ja/3/reference/expressions.html#yieldexpr)
+- [yieldについて #Python - Qiita](https://qiita.com/dossy/items/60bf3135f37feb7f6ff9)
+- [yieldのメリットを解説する #Python - Qiita](https://qiita.com/Tadahiro_Yamamura/items/26a925d9a670f01bf497)
+- [【Python】ジェネレータとyieldでちと遊んだ](https://zenn.dev/kinkinbeer135ml/articles/60077154c86228)
+
 
 ```
 import requests
