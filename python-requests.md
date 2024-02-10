@@ -41,6 +41,16 @@ data = {'key1': 'value1'}
 response = requests.post(url, data=data)
 ```
 
+
+### file転送したい時
+```
+url = 'https://www.google.co.jp/'
+# 画像ファイルの場合
+img_data = open('image.jpg', 'rb')
+files = {'file': img_data}
+response = requests.post(url, files=files)
+```
+
 ### headerを使用したい時
 
 ```python
