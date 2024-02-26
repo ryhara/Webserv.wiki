@@ -8,6 +8,8 @@ Welcome to the webserv wiki!
 
 [python requests](https://github.com/ryhara/Webserv/wiki/python-requests)
 
+[test](https://github.com/ryhara/Webserv/wiki/test)
+
 [レビュー用資料](https://github.com/ryhara/webserv/wiki/レビュー用資料)
 
 [参考資料](https://github.com/ryhara/Webserv/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
