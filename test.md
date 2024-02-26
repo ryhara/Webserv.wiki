@@ -19,6 +19,7 @@
 # Errorケース
 - [ ] `Host:`つけない→400 Bad Request
 - [ ] 対応していないメソッド→505 Not Implementeed
+- [ ] methodを許可していない場合→405 Method Not Allowed
 - [ ] リクエストライン、スペース多くする、3つ以上にする
 - [ ] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request
 - [ ] chunkedで異なるサイズ送る→400 Bad Request
