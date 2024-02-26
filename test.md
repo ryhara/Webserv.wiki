@@ -40,6 +40,8 @@
 - [ ] pythonでDELETE
 
 # CGI
+- [ ] 対応してる拡張子のみ実行できるか
+- [ ] 実行ファイルにパーミションある場合
 
 # Errorケース
 - [ ] `Host:`つけない→400 Bad Request
