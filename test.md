@@ -3,20 +3,21 @@
 
 
 # POST 
-- telnetでchunked, Content-Length
-- curlでchunked, Content-Length
-- pythonでテスト
+- [ ] curlでchunked, Content-Length
+- [ ] telnetでchunked, Content-Length
+- [ ] pythonでテスト
 
 # DELETE
-- curlでDELETE
+- [ ] curlでDELETE
+- [ ] telnetでDELETE
+- [ ] pythonでDELETE
 
 
 # Errorケース
-- `Host:`つけない
-- 対応していないメソッド
-- リクエストライン、スペース多くする、3つ以上にする
-- Header、2つ以上、`:SP`以外 
-- chunkedで異なるサイズ送る
-- Content-Length以上、以下の値を送る
-- body sizeより大きい値を送る。
-- 
+- [ ] `Host:`つけない→400 Bad Request
+- [ ] 対応していないメソッド→505 Not Implementeed
+- [ ] リクエストライン、スペース多くする、3つ以上にする
+- [ ] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request
+- [ ] chunkedで異なるサイズ送る→400 Bad Request
+- [ ] Content-Length以上、以下の値を送る→以上の場合、413 Payload Too Large、以下にはならないようにしてる
+- [ ] body sizeより大きい値を送る。→413 Payload Too Large
