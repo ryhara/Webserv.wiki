@@ -20,16 +20,16 @@ Configを持ち、実際にパースする
 | autoindex | false |
 | alias | ./www/ |
 | index | index.html |
-| upload_path | ./www/dir/ |
-| redir_path | http://google.com |
-| cgi_extension | .php |
+| upload_path | ./www/uploads/ |
+| redir_path | "" |
+| cgi_extension | "" |
 
 ## ServerConfigクラス　初期値
 | 要素　| 初期値 |
 | --- | --- |
-| port | 4242 |
+| port | 80 |
 | server_name | default |
-| max_body_size | 100 |
+| max_body_size | 2048 |
 | error_page | ./www/error_page/404.html |
 | location | |
 
