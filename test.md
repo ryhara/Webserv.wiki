@@ -53,7 +53,7 @@
 - [ ] Hostでホスト名とポート番号を指定する，しない
 - [ ] Host名が存在する場合としない場合
 - [ ] Connection: closeを送った場合
-- [ ] 
+- [ ] Transfer-EncodingとContent-Length２つある場合エラー
 
 # Errorケース
 - [ ] `Host:`つけない→400 Bad Request
