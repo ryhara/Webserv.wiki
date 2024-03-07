@@ -19,7 +19,7 @@
 - [X] カッコの周りに余計な要素がある
 
 # GET 
-- [ ] curl
+- [X] curl
 - [ ] telnet
 - [X] python
 - [X] locationに登録されていないルートの、サブディレクトリをみれるか
@@ -36,7 +36,7 @@
 
 # POST 
 - [ ] curlでchunked, Content-Length
-- # [ ] telnetでchunked, Content-Length
+- [ ] telnetでchunked, Content-Length
 - [X] pythonでテスト, chunked
 - [X] body
 - [X] file
@@ -48,22 +48,20 @@
 - [X] pythonでDELETE
 
 # CGI
-- [ ] 対応してる拡張子のみ実行できるか
+- [X] 対応してる拡張子のみ実行できるか
 - [ ] 実行ファイルにパーミションある場合
-- [ ] subdir内でも実行できるか
+- [X] subdir内でも実行できるか
 - [X] GET, sh, py
 - [X] 対応していない.rbファイルの場合ファイルとして開かれる
 - [X] GETでクエリ付き
 - [X] POST，sh, py(POSTはファイルを作成するわけではないのでOKを返す)
-- [ ] POSTでボディつき
+- [X] POSTでボディつき
 - [X] 無限ループ→504
 - [X] POSTで.rbなどをやるとbodyのない空ファイルに対するPOSTなので空のファイルが作成される
 - [X] chunkedも計算できていることの確認
-- [ ] DELETEは出来ないようになっているか
+- [X] DELETEは出来ないようになっているか
 
 # Header
-- [ ] Hostでホスト名とポート番号を指定する，しない
-- [ ] Host名が存在する場合としない場合
 - [X] Host名が適当な場合portの一番最初の設定を使う
 - [X] 同じportでもHost名が正しい場合Host名の設定を使う
 - [X] port番号が無い場合は80番として扱う
