@@ -71,15 +71,15 @@
 - [X] Transfer-EncodingとContent-Length２つある場合エラー
 
 # Errorケース
-- [ ] `Host:`つけない→400 Bad Request
+- [X] `Host:`つけない→400 Bad Request
+- [X] 対応していないバージョン505
 - [X] 対応していないメソッド→501 Not Implementeed
-- [ ] 対応していないバージョン505
 - [X] methodを許可していない場合→405 Method Not Allowed
-- [ ] リクエストライン、スペース多くする、3つ以上にする
-- [ ] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request
-- [ ] chunkedで異なるサイズ送る→400 Bad Request
-- [ ] Content-Length以上、以下の値を送る→以上の場合、413 Payload Too Large、以下にはならないようにしてる
 - [X] body sizeより大きい値を送る。→413 Payload Too Large
-- [ ] CGIで無限ループしないか
+- [X] リクエストライン、スペース多くする、3つ以上にする
+- [X] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request `: `の１つ目でくぎってるだけだから２つ以上にしても設定できる
+- [X] chunkedで異なるサイズ送る→400 Bad Request
+- [X] Content-Length以上、以下の値を送る→以上の場合、413 Payload Too Large、以下にはならないようにしてる
+
 - [ ] 権限系、htmlファイル自体や親ディレクトリにパーミッションかける
 - [ ] upload_pathにパーミッションかける 
