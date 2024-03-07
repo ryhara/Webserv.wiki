@@ -10,7 +10,7 @@
 - [X] 5_aliasに相対パス含まれる，　スラッシュで終わっていない
 - [X] 6_セミコロン２つ
 - [X] 7_対応外のメソッド
-- [ ] 8_serverまたは最後のlocationが閉じてない
+- [X] 8_serverまたは最後のlocationが閉じてない
 - [X] 対応外のlocationの中の要素
 - [X] 9_indexがディレクトリ
 - [X] 10_locationに相対パスが含まれている
@@ -20,11 +20,11 @@
 
 # GET 
 - [X] curl
-- [ ] telnet
+- [X] telnet
 - [X] python
 - [X] locationに登録されていないルートの、サブディレクトリをみれるか
 - [X] locationに登録されている、サブディレクトリをみれるか
-- [ ] telnetで先頭が`../`，なかに`/../`を含む
+- [X] telnetで先頭が`../`，なかに`/../`を含む
 
 # autoindex
 - [X] 一覧で見れるか
@@ -35,8 +35,8 @@
 - [X] redirectできるか
 
 # POST 
-- [ ] curlでchunked, Content-Length
-- [ ] telnetでchunked, Content-Length
+- [X] curlでchunked, Content-Length
+- [X] telnetでchunked, Content-Length
 - [X] pythonでテスト, chunked
 - [X] body
 - [X] file
