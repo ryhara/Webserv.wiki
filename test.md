@@ -40,16 +40,16 @@
 - [X] pythonでテスト, chunked
 - [X] body
 - [X] file
-- [ ] upload_pathを変えてみる
+- [X] upload_pathを変えてみる
 
 # DELETE
-- [ ] curlでDELETE
-- [ ] telnetでDELETE
+- [X] curlでDELETE
+- [X] telnetでDELETE
 - [X] pythonでDELETE
 
 # CGI
 - [X] 対応してる拡張子のみ実行できるか
-- [ ] 実行ファイルにパーミションある場合
+- [X] 実行ファイルにパーミションある場合
 - [X] subdir内でも実行できるか
 - [X] GET, sh, py
 - [X] 対応していない.rbファイルの場合ファイルとして開かれる
@@ -78,6 +78,5 @@
 - [X] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request `: `の１つ目でくぎってるだけだから２つ以上にしても設定できる
 - [X] chunkedで異なるサイズ送る→400 Bad Request
 - [X] Content-Length以上、以下の値を送る→以上の場合、413 Payload Too Large、以下にはならないようにしてる
-
-- [ ] 権限系、htmlファイル自体や親ディレクトリにパーミッションかける
-- [ ] upload_pathにパーミッションかける 
+- [X] 権限系、htmlファイル自体や親ディレクトリにパーミッションかける
+- [X] upload_pathにパーミッションかける 
