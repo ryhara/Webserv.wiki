@@ -36,7 +36,7 @@
 
 # POST 
 - [ ] curlでchunked, Content-Length
-- [ ] telnetでchunked, Content-Length
+- # [ ] telnetでchunked, Content-Length
 - [X] pythonでテスト, chunked
 - [X] body
 - [X] file
@@ -44,7 +44,7 @@
 
 # DELETE
 - [ ] curlでDELETE
-- [] telnetでDELETE
+- [ ] telnetでDELETE
 - [X] pythonでDELETE
 
 # CGI
