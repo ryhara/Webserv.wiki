@@ -21,55 +21,65 @@
 # GET 
 - [ ] curl
 - [ ] telnet
-- [ ] python
-- [ ] locationに登録されていないルートの、サブディレクトリをみれるか
-- [ ] locationに登録されている、サブディレクトリをみれるか
-- [ ] 先頭が`../`，なかに`/../`を含む
+- [X] python
+- [X] locationに登録されていないルートの、サブディレクトリをみれるか
+- [X] locationに登録されている、サブディレクトリをみれるか
+- [ ] telnetで先頭が`../`，なかに`/../`を含む
 
 # autoindex
-- [ ] 一覧で見れるか
-- [ ] 他のディレクトリへとべるか
-- [ ] 他のファイルへ飛べるか
+- [X] 一覧で見れるか
+- [X] 他のディレクトリへとべるか
+- [X] 他のファイルへ飛べるか
 
 # redirect
-- [ ] redirectできるか
+- [X] redirectできるか
 
 # POST 
 - [ ] curlでchunked, Content-Length
 - [ ] telnetでchunked, Content-Length
-- [ ] pythonでテスト
+- [X] pythonでテスト, chunked
+- [X] body
+- [X] file
 - [ ] upload_pathを変えてみる
 
 # DELETE
 - [ ] curlでDELETE
-- [ ] telnetでDELETE
-- [ ] pythonでDELETE
+- [] telnetでDELETE
+- [X] pythonでDELETE
 
 # CGI
 - [ ] 対応してる拡張子のみ実行できるか
 - [ ] 実行ファイルにパーミションある場合
 - [ ] subdir内でも実行できるか
-- [ ] GETでクエリ付き
+- [X] GET, sh, py
+- [X] 対応していない.rbファイルの場合ファイルとして開かれる
+- [X] GETでクエリ付き
+- [X] POST，sh, py(POSTはファイルを作成するわけではないのでOKを返す)
 - [ ] POSTでボディつき
-- [ ] クエリなし
+- [X] 無限ループ→504
+- [X] POSTで.rbなどをやるとbodyのない空ファイルに対するPOSTなので空のファイルが作成される
+- [X] chunkedも計算できていることの確認
 - [ ] DELETEは出来ないようになっているか
 
 # Header
 - [ ] Hostでホスト名とポート番号を指定する，しない
 - [ ] Host名が存在する場合としない場合
-- [ ] Connection: closeを送った場合
-- [ ] Transfer-EncodingとContent-Length２つある場合エラー
+- [X] Host名が適当な場合portの一番最初の設定を使う
+- [X] 同じportでもHost名が正しい場合Host名の設定を使う
+- [X] port番号が無い場合は80番として扱う
+- [X] Connection: closeを送った場合→closeになっているtelnetで確認する
+- [X] Transfer-EncodingとContent-Length２つある場合エラー
 
 # Errorケース
 - [ ] `Host:`つけない→400 Bad Request
-- [ ] 対応していないメソッド→501 Not Implementeed
+- [X] 対応していないメソッド→501 Not Implementeed
 - [ ] 対応していないバージョン505
-- [ ] methodを許可していない場合→405 Method Not Allowed
+- [X] methodを許可していない場合→405 Method Not Allowed
 - [ ] リクエストライン、スペース多くする、3つ以上にする
 - [ ] Header、2つ以上の要素、`:SP`以外で区切る →400 Bad Request
 - [ ] chunkedで異なるサイズ送る→400 Bad Request
 - [ ] Content-Length以上、以下の値を送る→以上の場合、413 Payload Too Large、以下にはならないようにしてる
-- [ ] body sizeより大きい値を送る。→413 Payload Too Large
+- [X] body sizeより大きい値を送る。→413 Payload Too Large
 - [ ] CGIで無限ループしないか
 - [ ] 権限系、htmlファイル自体や親ディレクトリにパーミッションかける
 - [ ] upload_pathにパーミッションかける 
